@@ -1,0 +1,12 @@
+$RECYCLE.BIN/
+*.log
+.vscode/
+data/
+scripts/
+.ipynb_checkpoints/
+checkpoint/
+weight/
+model/
+*.pt
+*.key
+__pycache__/
